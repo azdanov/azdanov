@@ -6,7 +6,6 @@ Either way, thanks for the visit! 🙂
 
 Cool stuff that you can check out:
 
-- https://cachyos.org/
 - https://astronvim.com/
 - https://www.seafoam-labs.org/
 
